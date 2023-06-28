@@ -1,4 +1,6 @@
 
+![cc](https://github.com/WrNiharika/Demo2/assets/131643245/d2676659-fc8c-419d-9080-2ce2deed4182)
+
 |**Section** | **Details** | **Reference**|
 --- | --- | ---
 |Introduction | 200 words | * https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ * https://speedlegal.io/post/ai-based-applications-for-the-legal-field-analyzed * https://www.forbes.com/sites/forbestechcouncil/2021/08/23/legal-tech-artificial-intelligence-enabled-review/?sh=4d2f8913acab|
