@@ -2,9 +2,9 @@
 ![cc](https://github.com/WrNiharika/Demo2/assets/131643245/d2676659-fc8c-419d-9080-2ce2deed4182)
 
 # Table of Contents
-1. [My Topic Title](#introduction)
-2. [My topic subtitle](#how-to-determine-the-need-for-cognitive-computing-in-legal-services)
-3. [My topic subtitle](#use-cases-of-cognitive-computing-in-paralegal-services)
+1. [Introduction](#introduction)
+2. [Need for Cognitive Computing in Legal Services](#how-to-determine-the-need-for-cognitive-computing-in-legal-services)
+3. [Use cases of Cognitive Computing in Paralegal Services](#use-cases-of-cognitive-computing-in-paralegal-services)
 
 # Introduction
 
