@@ -5,7 +5,7 @@
 1. [Introduction](#introduction)
 2. [Need for Cognitive Computing in Legal Services](#how-to-determine-the-need-for-cognitive-computing-in-legal-services)
 3. [Use cases of Cognitive Computing in Paralegal Services](#use-cases-of-cognitive-computing-in-paralegal-services)
-4. [What is OCR in the Legal Industry?] (#what-is-OCR-in-the-legal-industry)
+4. [What is OCR in the Legal Industry?] (#what-is-ocr-in-the-legal-industry)
 
 # Introduction
 
