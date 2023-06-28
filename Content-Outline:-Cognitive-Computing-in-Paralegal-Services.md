@@ -4,6 +4,7 @@
 # Table of Contents
 1. [My Topic Title](#introduction)
 2. [My topic subtitle](#how-to-determine-the-need-for-cognitive-computing-in-legal-services)
+3. [My topic subtitle](#use-cases-of-cognitive-computing-in-paralegal-services)
 
 # Introduction
 
