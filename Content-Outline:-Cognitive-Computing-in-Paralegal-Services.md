@@ -95,3 +95,6 @@ At Maruti Techlabs, we developed AIParalegal, a document analysis and summarizat
 The tool further leverages artificial intelligence (AI) and machine learning (ML) technologies to process and summarize medical documents in a way that’s easily understandable by legal professionals. TheWith advanced NLP models, the tool can scan and analyze documents with advanced NLP models, and ML algorithms help extract relevant attributes from them.
 AIParalegal could significantly reduce paralegals’ time to organize and review medical documents. The tool automates document scanning, assists in legal research, helps identify key data points, and improves overall efficiency and productivity.
 [Get in touch](https://marutitech.com/contact-us/) with AI Experts at Maruti Techlabs to make your legal practice paper-free!
+
+
+[niharika.bhagabati@gmail.com](mailto: niharika.choudhury@marutitech.com)
