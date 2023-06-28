@@ -3,7 +3,7 @@
 
 # Table of Contents
 1. [My Topic Title](#introduction)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#how-to-determine-the-need-for-cognitive-computing-in-legal-services)
 
 # Introduction
 
