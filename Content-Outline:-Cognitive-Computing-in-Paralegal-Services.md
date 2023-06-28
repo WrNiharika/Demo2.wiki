@@ -3,12 +3,13 @@
 
 #Table of Contents
 
-1. [My Topc Title] (#Introduction)
-2. [My Topc Title] (# How-to-Determine-the-Need-for-Cognitive-Computing-in-Legal-Services?)
-3. [My Topc Title] (#Use-Cases-of-Cognitive-Computing-in-Paralegal-Services)
-4. [My Topc Title] (#Benefits-of-Using-OCR-Software-in-Law-Firms)
-5. [My Topc Title] (#Conclusion)
-6. [My Topc Title] (#How-is-Maruti-Techlabs-Incorporating-Cognitive-Computing-Into-Paralegal-Services?)
+1. [My Topic Title] (#Cognitive Computing in Paralegal Services)
+2. [My Topic Subtitle] (#Introduction)
+2. [My Topic Title] (# How-to-Determine-the-Need-for-Cognitive-Computing-in-Legal-Services?)
+3. [My Topic Title] (#Use-Cases-of-Cognitive-Computing-in-Paralegal-Services)
+4. [My Topic Title] (#Benefits-of-Using-OCR-Software-in-Law-Firms)
+5. [My Topic Title] (#Conclusion)
+6. [My Topic Title] (#How-is-Maruti-Techlabs-Incorporating-Cognitive-Computing-Into-Paralegal-Services?)
 
 
 
