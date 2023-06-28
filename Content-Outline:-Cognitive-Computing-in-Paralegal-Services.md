@@ -1,4 +1,13 @@
+
+|Section | Details | Reference|
+---
+Introduction | 200 words | https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ [introduction]|
+
+
+
+
 # Introduction
+
 Cognitive computing, a subset of artificial intelligence, is marking a new dawn in legal services. Just as email revolutionized communication, cognitive computing is transforming the very core of paralegal services. This disruptive technology uses artificial intelligence, neural networks, machine learning, Natural Language Processing (NLP), and audio and image recognition to create super-efficient legal assistants.
 The introduction of AI in the legal field has already enabled professionals to expedite due diligence, document review, and contract analysis during litigation. These tasks were paper-intensive, time-consuming, and prone to human errors. Cognitive computing automates such studies, shrinking the job from hours to seconds.
 AIParalegal is your go-to cognitive computing tool for studying a legal clause or referring to a new amendment. It can help you research previous outcomes in similar cases. AIParalegal can fetch all the relevant data from a complex database within seconds. The device can also perform contract reviews, document verifications, and electronic billing quickly and accurately. 
@@ -9,19 +18,20 @@ To harness the full potential of AI, you must understand the full potential of t
 ## How to Determine the Need for Cognitive Computing in Legal Services?
 
 Before implementing cognitive computing into your legal practice, you must understand how this technology can be leveraged to automate recurring tasks, gain predictive insights, and, most importantly, optimize your ROI.  
+
 Here are some questions you must ask before incorporating cognitive computing into your legal practice:
 What tangible business value can cognitive computing deliver to your client? Does it provide faster legal services at reduced costs? Does it come with an AI bot for enhanced customer support?
-
-Not only time and money, but can cognitive computing implementation help your firm improve efficiency? Is the tool capable of reducing errors and making correct decisions? Is its performance at par with your best paralegal?
-What metricsare the metrics to measure the efficiency of your cognitive computing tool? Does it translate to higher client and employee satisfaction? Is it resulting in a higher number of cases settled?
-Does the cognitive computing tool help avoid legal malpractices and unauthorized law practicepractice of law? Can it improve legal outcomes by improving data accessibility and security?
+Not only time and money but can cognitive computing implementation help your firm improve efficiency? Is the tool capable of reducing errors and making correct decisions? Is its performance at par with your best paralegal?
+What metrics are the metrics to measure the efficiency of your cognitive computing tool? Does it translate to higher client and employee satisfaction? Is it resulting in a higher number of cases settled?
+Does the cognitive computing tool help avoid legal malpractices and unauthorized law practice of law? Can it improve legal outcomes by improving data accessibility and security?
 Can cognitive computing in the legal profession offer "rapid time to value"? How soon can you leverage its full potential?
 
 ## Use Cases of Cognitive Computing in Paralegal Services
+
 ### Contract Review & Management 
 Cognitive computing can automate contract review processes, making them more efficient and faster. CRA tools can flag risky contracts, redline errors, suggest changes, and make negotiations just like an expert attorney.
 COIN by JPMorgan leverages AI and ML to review agreements and contracts. It was initially developed to address blatant errors in their wholesale contracts. Today, COIN performs 36,000 hours of legal work within seconds.
-Similarly, [LawGeex's](https://www.lawgeex.com/wp-content/uploads/2021/10/May2021-Forrester_TEI_Report-LawGeex.pdf) contract review automation tool has helped its client achieve a 209% ROI and save over 6,500 hours in contract review and negotiation. LawGeex claims that with its tool, law firms can reduce contract review time by 80% with its tool. This tool can cut costs by 90 percent.
+Similarly, [LawGeex's](https://www.lawgeex.com/wp-content/uploads/2021/10/May2021-Forrester_TEI_Report-LawGeex.pdf) contract review automation tool has helped its client achieve a 209% ROI and save over 6,500 hours in contract review and negotiation. LawGeex claims that with its tool, law firms can reduce contract review time by 80% with its tool. This tool can cut costs by 90 per cent.
 ### Document Discovery
 Legal firms often spend hours combing through vast amounts of data to find evidence and build a case. With the explosion of digital communication, this haystack of data is just getting larger, making the process overwhelming, time-consuming, and costly. AI and OCR in the legal industry are transforming document discovery altogether.
 Everlaw, the e-discovery software, uses AI, ML, and cloud computing for law firms. It leverages the benefits of OCR technology to upload, review, and produce documents instantly. Everlaw can help in setting narratives, analyzing testimony, and organizing arguments. 
@@ -33,7 +43,7 @@ One of the most crucial paralegal services is predicting legal outcomes. Expert 
 RavelLaw offers a predictive analysis that helps attorneys identify outcomes based on relevant case laws, precedents, and judicial rulings.
 CaseText is another predictive AI tool that allows lawyers to forecast opposing counsel's arguments. This software studies previous case arguments by the opposition lawyer and offers a predictive analysis.
 ### Bail & Sentencing Decisions
-Judges have always relied on statistics, data, and probability to makefor making bail and sentencing decisions. For example, a judge must analyze the risks of a defendant escaping the country or committing another crime before granting bail. Similarly, before sentencing, the judge must analyze the defendant's probability of probability of the defendant correcting their behavior.  
+Judges have always relied on statistics, data, and probability to make for making bail and sentencing decisions. For example, a judge must analyze the risks of a defendant escaping the country or committing another crime before granting bail. Similarly, before sentencing, the judge must analyze the defendant's probability of probability of the defendant correcting their behavior.  
 However, with the increasing complexity of data, these decisions face unique challenges. Cognitive computing tools could be the perfect assistant to help judges with all the information they need to make the most sensible decision.
 COMPAS (Correctional Offender Management Profiling for Alternative Solutions) is one such AI tool. It is a risk assessment tool that predicts release risk based on age, gender, race, previous records, and several other factors related to the convict. 
 Public Safety Assessment (PSA) is another predictive AI tool that can predict an individual's future misconduct risk. With this, PSA helps the court decide on the length of sentencing.
