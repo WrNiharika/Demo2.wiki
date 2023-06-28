@@ -1,11 +1,11 @@
 
 |**Section** | **Details** | **Reference**|
 --- | --- | ---
-|Introduction | 200 words | https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ https://speedlegal.io/post/ai-based-applications-for-the-legal-field-analyzed https://www.forbes.com/sites/forbestechcouncil/2021/08/23/legal-tech-artificial-intelligence-enabled-review/?sh=4d2f8913acab|
-
+|Introduction | 200 words | * https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ * *https://speedlegal.io/post/ai-based-applications-for-the-legal-field-analyzed * https://www.forbes.com/sites/forbestechcouncil/2021/08/23/legal-tech-artificial-intelligence-enabled-review/?sh=4d2f8913acab|
+--- | --- | ---
 |Determining the Need for Cognitive Computing in Legal Services|100 words| https://jolt.richmond.edu/files/2018/02/Artificial-Intelligence-Cognitive-Computing-for-Lawyers-and-Their-Clients.pdf|
-
-
+--- | --- | ---
+|Determining the Need for Cognitive Computing in Legal Services|
 
 # Introduction
 
