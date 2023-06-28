@@ -2,17 +2,8 @@
 ![cc](https://github.com/WrNiharika/Demo2/assets/131643245/d2676659-fc8c-419d-9080-2ce2deed4182)
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
+1. [My Topic Title](#introduction)
 2. [My topic subtitle](#my-topic-subtitle)
-
-1. [My topic subtitle] (#Introduction)
-2. [My topic subtitle] (#How-to-Determine-the-Need-for-Cognitive-Computing-in-Legal-Services?)
-3. [My topic subtitle] (#Use-Cases-of-Cognitive-Computing-in-Paralegal-Services)
-4. [My topic subtitle] (#Benefits-of-Using-OCR-Software-in-Law-Firms)
-5. [My topic subtitle] (#Conclusion)
-6. [My topic subtitle] (#How-is-Maruti-Techlabs-Incorporating-Cognitive-Computing-Into-Paralegal-Services?)
-
-
 
 # Introduction
 
