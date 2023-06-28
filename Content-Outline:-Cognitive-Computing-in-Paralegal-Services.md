@@ -1,6 +1,6 @@
 
-|Section | Details | Reference|
----
+|**Section** | **Details** | **Reference**|
+--- | --- | ---
 Introduction | 200 words | https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ [introduction]|
 
 
