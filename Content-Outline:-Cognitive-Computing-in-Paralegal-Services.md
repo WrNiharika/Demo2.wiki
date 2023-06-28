@@ -1,8 +1,8 @@
 
 |**Section** | **Details** | **Reference**|
 --- | --- | ---
-Introduction | 200 words | https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ [introduction]|
-
+|Introduction | 200 words | https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ [introduction]|
+|Determining the Need for Cognitive Computing in Legal Services|100 words| https://jolt.richmond.edu/files/2018/02/Artificial-Intelligence-Cognitive-Computing-for-Lawyers-and-Their-Clients.pdf|
 
 
 
