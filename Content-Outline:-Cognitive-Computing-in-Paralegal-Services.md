@@ -97,4 +97,4 @@ AIParalegal could significantly reduce paralegals’ time to organize and review
 [Get in touch](https://marutitech.com/contact-us/) with AI Experts at Maruti Techlabs to make your legal practice paper-free!
 
 
-[niharika.bhagabati@gmail.com](mailto: niharika.choudhury@marutitech.com)
+[niharika.bhagabati@gmail.com] (mailto: niharika.choudhury@marutitech.com)
