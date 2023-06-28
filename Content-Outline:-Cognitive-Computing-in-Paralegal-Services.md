@@ -1,11 +1,14 @@
 
 ![cc](https://github.com/WrNiharika/Demo2/assets/131643245/d2676659-fc8c-419d-9080-2ce2deed4182)
 
-|**Section** | **Details** | **Reference**|
---- | --- | ---
-|Introduction | 200 words | * https://www.linkedin.com/pulse/cognitive-computing-trends-innovations-legal-domain-blog-anubhuti/ * https://speedlegal.io/post/ai-based-applications-for-the-legal-field-analyzed * https://www.forbes.com/sites/forbestechcouncil/2021/08/23/legal-tech-artificial-intelligence-enabled-review/?sh=4d2f8913acab|
---- | --- | ---
-|Determining the Need for Cognitive Computing in Legal Services|100 words| https://jolt.richmond.edu/files/2018/02/Artificial-Intelligence-Cognitive-Computing-for-Lawyers-and-Their-Clients.pdf|
+#Table of Contents
+
+1. [My Topc Title] (#Introduction)
+2. [My Topc Title] (# How-to-Determine-the-Need-for-Cognitive-Computing-in-Legal-Services?)
+3. [My Topc Title] (#Use-Cases-of-Cognitive-Computing-in-Paralegal-Services)
+4. [My Topc Title] (#Benefits-of-Using-OCR-Software-in-Law-Firms)
+5. [My Topc Title] (#Conclusion)
+6. [My Topc Title] (#How-is-Maruti-Techlabs-Incorporating-Cognitive-Computing-Into-Paralegal-Services?)
 
 
 
