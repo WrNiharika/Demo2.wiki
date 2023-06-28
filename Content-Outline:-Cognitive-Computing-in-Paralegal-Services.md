@@ -1,6 +1,10 @@
 
 ![cc](https://github.com/WrNiharika/Demo2/assets/131643245/d2676659-fc8c-419d-9080-2ce2deed4182)
 
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
+
 #Table of Contents
 
 1. [My Topic Title] (#Cognitive Computing in Paralegal Services)
